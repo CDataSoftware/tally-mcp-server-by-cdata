@@ -1,10 +1,7 @@
 # tally-mcp-server-by-cdata
 <!-- deprecation-banner -->
-> [!WARNING]
-> **This repository is deprecated and archived.** It is no longer maintained and will not receive updates or fixes.
->
-> - **Agentic coding** (Claude Code, Cursor, GitHub Copilot, and similar tools): use the [CData CLI](https://www.cdata.com/solutions/cli/) to give coding agents live access to Tally data.
-> - **Enterprise AI and MCP**: use [CData Connect AI](https://www.cdata.com/ai/), CData's managed MCP platform, to connect AI assistants and agents to Tally and other enterprise data.
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.** To give Claude, ChatGPT, Cursor, and other AI tools live access to Tally data, use [CData Connect AI](https://www.cdata.com/ai/), CData's managed MCP server for Tally and hundreds of other sources. No drivers or local setup required.
 
 CData's Model Context Protocol (MCP) Server for Tally
 
